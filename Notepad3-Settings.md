@@ -357,7 +357,7 @@ Confidence/Reliability level for reliability switch in encoding dialog.
 Bias/Bonus on top of Confidence/Reliability if current system's ANSI Code-Page is file encoding analysis result.
 (This will push detection algorithm to like system's ANSI Code-Page more than other detection result)
 
-### UchardetLanguageFilter=31
+#### UchardetLanguageFilter=31
 ```
 ;  Bitmask controlling which CJK charset probers are active in uchardet:
 ;    Bit 0 (0x01/1)  = Chinese Simplified (GB18030)
