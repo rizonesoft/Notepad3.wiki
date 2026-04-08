@@ -25,11 +25,11 @@ For examples all Menu ? Settings will go here.
 #### `SettingsVersion=5`
 #### `Favorites=%APPDATA%\Rizonesoft\Notepad3\Favorites\`
 
-***
-
 #### `AnalyzeReliableConfidenceLevel=50`
 
 Confidence/Reliability level for reliability switch in encoding dialog.
+
+***
 
 ## `[Settings2]`
 
