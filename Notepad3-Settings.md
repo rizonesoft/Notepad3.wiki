@@ -27,6 +27,10 @@ For examples all Menu ? Settings will go here.
 
 ***
 
+#### `AnalyzeReliableConfidenceLevel=50`
+
+Confidence/Reliability level for reliability switch in encoding dialog.
+
 ## `[Settings2]`
 
 This section offers some advanced Notepad3 program settings, and can only be edited manually.
@@ -347,10 +351,6 @@ This parameter is not used at the moment.
 #### `DevDebugMode=0`
 
 Encoding Detector information in Titlebar. This parameter is used to "debug"  UCHARDET
-
-#### `AnalyzeReliableConfidenceLevel=66`
-
-Confidence/Reliability level for reliability switch in encoding dialog.
 
 #### `LocaleAnsiCodePageAnalysisBonus=33`
 
