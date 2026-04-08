@@ -132,14 +132,14 @@ If you don't like it, you can configure e.g.
 - [Settings2] filebrowser.exe=Explorer++.exe (https://explorerplusplus.com/) (side-by-side Notepad3), or
 - [Settings2] filebrowser.exe=Q-Dir_x64+.exe (https://www.softwareok.de/?seite=Freeware/Q-Dir/) (side-by-side Notepad3)
 
-#### `grepWin.exe=grepWinNP3.exe`
+#### `grepWin.exe=%PORTABLEAPPS_DIR%\grepWinPortable\grepWinPortable.exe`
 
-We have integrated of a Powerful External Tool called **grepWinNP3**. 
-**grepWinNP3** is a simple search and replace tool which can use regular expressions to do its job. 
+We have integrated of a Powerful External Tool called **grepWin**. 
+**grepWin** is a simple search and replace tool which can use regular expressions to do its job. 
 
 This allows to do much more powerful searches and replaces in Files.
 
-**grepWinNP3** can be launched:
+**grepWin** can be launched:
 - from "File --> Launch --> Search in Files"
 - or from "Edit --> Search --> Search in Files"
 - or simply with "`Ctrl+Shift+F`"
