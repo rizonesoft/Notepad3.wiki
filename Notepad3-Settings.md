@@ -297,6 +297,8 @@ Set to `true` to revert to old selection behavior:
 
 #### `LaunchInstanceFullVisible=true`
 
+#### `;MaxFileDropInstances=20`
+
 #### `UseOldStyleBraceMatching=0`
 
 UseOldStyleBraceMatching=1 to switch back to (not recommended) old style behavior
